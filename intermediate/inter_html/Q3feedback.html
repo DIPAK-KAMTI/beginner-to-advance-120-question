@@ -1,0 +1,37 @@
+<!-- Create a feedback form using radio buttons, checkboxes, dropdowns and textarea.
+ -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>feedback-form</title>
+</head>
+<body>
+    <h1>Feedback Form</h1>
+    <form style="display: flex; flex-direction: column; max-width: 500px; margin: 0 auto;">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+        <label for="age">Age:</label>
+        <input type="number" id="age" name="age" min="8" max="120">
+        <label for="gender">Gender:</label>
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label>
+        <label for="rating">Rate us:</label>
+        <select id="rating" name="rating">
+            <option value="1">1 - Poor</option>
+            <option value="2">2 - Fair</option>
+            <option value="3">3 - Good</option>
+            <option value="4">4 - Very Good</option>
+            <option value="5">5 - Excellent</option>
+        </select>
+        <label for="textarea">Comments:</label>
+        <textarea id="textarea" name="comments" rows="4" cols="50"></textarea>
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>

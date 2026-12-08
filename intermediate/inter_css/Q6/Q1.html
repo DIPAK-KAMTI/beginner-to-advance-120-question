@@ -1,0 +1,154 @@
+<!-- 54. Create a dropdown menu using CSS. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>mycss</title>
+    <style>
+        body{
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: rgb(218, 99, 218);
+        }
+        .container{
+            
+            /* border:2px solid black; */
+            box-shadow: 1px 1px 24px 10px rgb(10 10 10 / 47%);
+            border-radius: 10px;
+            background-color: aliceblue;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .dropdown{
+            margin-top: 0px;
+            padding: 20px;
+            position: relative;
+        }
+        .dropdown summary{
+            min-width: 180px;
+            border: 2px solid black;
+            border-radius: 10px;
+            padding: 10px;
+            color: brown;
+            font-size: 15px;
+            background-color: white;
+            cursor: pointer;
+            list-style: none;
+        }
+        .dropdown summary::-webkit-details-marker{
+            display: none;
+        }
+        .dropdown summary:hover{
+            background-color: rgb(197, 91, 197);
+            color: aliceblue;
+        }
+        #dropdown-options{
+            position: absolute;
+            z-index: 1;
+            min-width: 180px;
+            margin: 4px 0 0 20px;
+            padding: 4px;
+            list-style: none;
+            border: 1px solid rgb(179, 56, 158);
+            border-radius: 8px;
+            background-color: white;
+        }
+        .dropdown:not([open]) #dropdown-options{
+            display: none;
+        }
+        #dropdown-options input{
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            overflow: hidden;
+            clip-path: inset(50%);
+            white-space: nowrap;
+        }
+        #dropdown-options label{
+            display: block;
+            padding: 10px;
+            border: 0;
+            border-radius: 5px;
+            background: white;
+            color: brown;
+            font-size: 15px;
+            text-align: left;
+            cursor: pointer;
+        }
+        #dropdown-options label:hover,
+        #dropdown-options input:focus-visible + label{
+            background-color: rgb(95, 18, 95);
+            color: aliceblue;
+        }
+        #dropdown-options input:checked + label{
+            background-color: rgb(179, 56, 158);
+            color: white;
+        }
+        .dropdown .selected-option{
+            display: none;
+        }
+        .dropdown:has(#option-download:checked) .placeholder,
+        .dropdown:has(#option-print:checked) .placeholder,
+        .dropdown:has(#option-four:checked) .placeholder,
+        .dropdown:has(#option-five:checked) .placeholder,
+        .dropdown:has(#option-six:checked) .placeholder{
+            display: none;
+        }
+        .dropdown:has(#option-download:checked) .selected-download,
+        .dropdown:has(#option-print:checked) .selected-print,
+        .dropdown:has(#option-four:checked) .selected-four,
+        .dropdown:has(#option-five:checked) .selected-five,
+        .dropdown:has(#option-six:checked) .selected-six{
+            display: inline;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="container">
+
+        <h2>This is a simple dropdown menu created with CSS.</h2>
+        <section class="dropdown">
+            <details>
+                <summary>
+                    <span class="placeholder">Click to expand</span>
+                    <span class="selected-option selected-download">Click to download</span>
+                    <span class="selected-option selected-print">Click to print</span>
+                    <span class="selected-option selected-four">Option 4</span>
+                    <span class="selected-option selected-five">Option 5</span>
+                    <span class="selected-option selected-six">Option 6</span>
+                </summary>
+                <ul id="dropdown-options">
+                    <li>
+                        <input type="radio" name="dropdown-option" id="option-download">
+                        <label for="option-download">Click to download</label>
+                    </li>
+                    <li>
+                        <input type="radio" name="dropdown-option" id="option-print">
+                        <label for="option-print">Click to print</label>
+                    </li>
+                    <li>
+                        <input type="radio" name="dropdown-option" id="option-four">
+                        <label for="option-four">Option 4</label>
+                    </li>
+                    <li>
+                        <input type="radio" name="dropdown-option" id="option-five">
+                        <label for="option-five">Option 5</label>
+                    </li>
+                    <li>
+                        <input type="radio" name="dropdown-option" id="option-six">
+                        <label for="option-six">Option 6</label>
+                    </li>
+                </ul>
+            </details>
+    </section>
+</div>
+</body>
+</html>

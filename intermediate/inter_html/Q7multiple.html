@@ -1,0 +1,120 @@
+<!-- 47. Create a multi-section webpage with internal navigation links. -->
+<!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dipak's Portfolio</title>
+    <style>
+       header{
+         margin: 5px 5px 0px 5px;
+         padding: 0px;
+         background-color: #f6f7f4fd;
+         border: 1px solid #e4e2e2;
+         border-radius: 15px;
+         box-shadow: 1px 1px 5px 5px rgba(0, 0, 0, 0.1);
+       }
+       h1{
+         margin: 0;
+         padding: 0px;
+         display: flex;
+         justify-content: center;
+         font-size: 45px;
+         cursor: pointer;
+       }
+       header nav ul{
+         padding: 0px;
+         display: flex;
+         justify-content: center;
+         column-gap: 31px;
+         list-style: none;
+       }
+       ul li a:hover{
+         color: green;
+
+       }
+        .nav-item.active{
+         color: rgb(39, 63, 3);
+       }
+       main h2{
+         text-align: center;
+       }
+       main .row{
+         margin: 5px;
+         width: 27%;
+       }
+
+       main .column{
+         display: flex;
+         gap:18px;
+         margin: 0px 40px;
+         /* justify-content: space-evenly; */
+       }
+       main .column-part{
+         flex: 1;
+         min-width:0;
+        
+       }
+       .column-part:hover{
+          border: 2px solid #ebf3e2;
+         border-radius: 12px;
+         box-shadow: 1px 1px 5px 5px rgba(0, 0, 0, 0.1);
+       }
+    </style>    
+ </head>
+ <body>
+    <header class="header">
+      <h1 class="heading1">Dipak Portfolio</h1>
+      <nav class="nav">
+         <ul class="nav-list">
+            <li class="list1"><a class="nav-item" href="#about">About Me</a></li>
+            <li class="list2"><a class="nav-item" href="#skills">Skills</a></li>
+            <li class="list3"><a class="nav-item" href="#projects">Projects</a></li>
+            <li class="list4"><a class="nav-item" href="#contact">Contact</a></li>
+         </ul>
+      </nav>
+    </header>
+    <main class="main">
+      <section id="about" class="row">
+         <h2>About Me</h2>
+         <p>Hello, I'm Dipak! I'm a passionate web developer with experience in creating engaging and user-friendly websites.</p>
+      </section>
+   <section class="column">
+      <section id="skills" class="column-part">
+         <h2>Skills</h2>
+         <p>Here are some of my skills:</p>
+         <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>Python</li>
+         </ul>
+      </section>
+      <section id="projects" class="column-part">
+         <h2>Projects</h2>
+         <p>Here are some of my projects:</p>
+         <ul>
+            <li><h3>praxisPages</h3>
+            <p>A simple static website for a local business.</p>
+            </li>
+            <li><h3>Project 2</h3>
+            <p>A simple web application for managing tasks.</p>
+            </li>
+            <li><h3>Project 3</h3>
+            <p>A mobile-responsive e-commerce website.</p>
+            </li>
+         </ul>
+      </section>
+      <section id="contact" class="column-part">
+         <h2>Contact</h2>
+         <p>You can reach me at:</p>
+         <ul>
+            <li>Email: dipak@example.com</li>
+            <li>Phone: 123-456-7890</li>
+         </ul>
+      </section>
+   </section>
+    </main>
+    <script src="Q7sccript.js"></script>
+ </body>
+ </html>

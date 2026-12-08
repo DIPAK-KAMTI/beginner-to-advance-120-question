@@ -1,0 +1,50 @@
+<!-- Create a navigation bar using Flexbox. -->
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navigation Bar</title>
+    <style>
+        .nav{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #333;
+            padding: 1rem;
+        }
+        .nav ul{
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+        .nav ul li{
+            margin-right: 1rem;
+            cursor: pointer;
+        }
+        .nav ul li a{
+            color: white;
+            text-decoration: none;
+        }
+        nav ul li a:hover{
+            text-decoration: underline;
+            color: blue;
+        }
+        
+    </style>
+ </head>
+ <body>
+    <div class="nav">
+        <nav>
+            <ul>
+                <li class="nav-item"><a href="#">Home</a></li>
+                <li class="nav-item"><a href="#">About</a></li>
+                <li class="nav-item"><a href="#">Services</a></li>
+                <li class="nav-item"><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+ </body>
+ </html>

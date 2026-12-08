@@ -1,0 +1,98 @@
+<!-- 53. Build a responsive webpage using media queries for mobile, tablet and desktop. -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Card-Layout</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            margin: 5px 5px 0 5px;
+            border: 1px solid #e4e2e2;
+            border-radius: 15px;
+            box-shadow: inset 1px 1px 35px 5px #4a035252;
+        }
+
+        h1 {
+            color: rgb(80, 14, 110);
+            text-align: center;
+            font-size: 40px;
+            text-decoration: underline;
+        }
+
+        nav ul {
+            margin-bottom: 10px;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            column-gap: 30px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .card {
+            border: 1px solid #e4e2e2;
+            border-radius: 15px;
+            box-shadow: 1px 1px 5px 5px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            /* width: 100%; */
+            transition: box-shadow 0.3s ease-in-out, transform 0.3s ease-in-out;
+        }
+
+        .card:hover {
+            box-shadow: 0 0 12px 4px rgba(80, 14, 110, 0.4);
+            transform: translateY(-4px);
+        }
+    </style>
+    <link rel="stylesheet" href="style1.css">
+</head>
+
+<body>
+    <header>
+        <h1>Card Layout</h1>
+        <nav>
+            <ul class="listItems">
+                <li class="items"><a href="#FirstCard">First Card</a></li>
+                <li class="items"><a href="#SecondCard">Second Card</a></li>
+                <li class="items"><a href="#ThirdCard">Third Card</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="grid">
+        <section class="card" id="FirstCard">
+            <h2>First Card</h2>
+            <p>This is the content of the first card. Lorem ipsum dolor, sit amet consectetur adipisicing elit. Labore,
+                ad accusantium nesciunt, natus voluptatum aperiam animi dignissimos, incidunt voluptas voluptatem
+                aliquid. </p>
+        </section>
+        <section class="card" id="SecondCard">
+            <h2>Second Card</h2>
+            <p>This is the content of the second card. Lorem ipsum dolor, sit amet consectetur adipisicing elit. Labore,
+                ad accusantium nesciunt, natus voluptatum aperiam animi dignissimos, incidunt voluptas voluptatem
+                aliquid. </p>
+        </section>
+        <section class="card" id="ThirdCard">
+            <h2>Third Card</h2>
+            <p>This is the content of the third card. Lorem ipsum dolor, sit amet consectetur adipisicing elit. Labore,
+                ad accusantium nesciunt, natus voluptatum aperiam animi dignissimos, incidunt voluptas voluptatem
+                aliquid. </p>
+        </section>
+    </main>
+</body>
+
+</html>
+
+<!-- tell what its mean grid-template-columns: repeat(3, 1fr); -->
+<!-- This creates three equal-width columns and repeat is used to repeat the column definition three times and fr denotes the fractional unit of the viewport size -->

@@ -1,0 +1,256 @@
+Level 1 – Beginner
+Fundamentals
+Your target: Understand syntax and write small programs without copying.
+A. HTML – 8 questions
+1. Create a basic HTML page with a title, heading, paragraph and horizontal line.
+
+2. Create a webpage using all six heading tags (h1 to h6).
+
+3. Create an ordered list of five programming languages and an unordered list of five technologies.
+
+4. Create a table containing student name, roll number, course and marks. Add at least five students.
+
+5. Create a registration form containing name, email, password, age and gender.
+
+6. Insert three images into a webpage with appropriate alt attributes.
+
+7. Create hyperlinks that open Google, YouTube and GitHub in a new tab.
+
+8. Create a semantic webpage using header, nav, main, section and footer.
+B. CSS – 8 questions
+9. Change the background colour, text colour and font size of a webpage.
+
+10. Create three boxes with different heights, widths and background colours.
+
+11. Create a box using the CSS Box Model. Apply margin, padding and border.
+
+12. Create a button and apply a hover effect.
+
+13. Create a webpage with a heading centred horizontally and vertically.
+
+14. Create a card with a border, rounded corners and box shadow.
+
+15. Create a navigation bar using Flexbox.
+
+16. Write a media query that changes the background colour when the screen width is below 600px.
+C. JavaScript – 24 questions
+Variables and operators
+17. Declare three variables using let, const and var. Print their values.
+
+18. Take two numbers and perform addition, subtraction, multiplication, division and modulus.
+
+19. Write a program to swap two variables.
+
+20. Take a user's age and check whether they are eligible to vote.
+Conditional statements and loops
+21. Write a program to check whether a number is even or odd.
+
+22. Write a program to find the greatest among three numbers.
+
+23. Write a program to print numbers from 1 to 100 using a for loop.
+
+24. Print the multiplication table of any given number.
+
+25. Calculate the sum of numbers from 1 to N.
+
+26. Write a program to calculate the factorial of a number.
+
+27. Print all even numbers between 1 and 100.
+
+28. Write a program to reverse a number.
+Functions and strings
+29. Create a function that accepts two numbers and returns their sum.
+
+30. Create an arrow function that calculates the square of a number.
+
+31. Write a function to check whether a number is prime.
+
+32. Count the number of characters in a string.
+
+33. Convert a string to uppercase and lowercase.
+
+34. Check whether a string is a palindrome.
+Arrays and objects
+35. Create an array of five numbers and print each element using a loop.
+
+36. Find the largest and smallest number in an array.
+
+37. Add and remove elements using push(), pop(), shift() and unshift().
+
+38. Create an object representing a student with name, age, course and marks. Print all its properties.
+
+39. Create an array of student objects and display their names.
+
+40. Use map() to create a new array containing the squares of [1, 2, 3, 4, 5].
+
+Level 2 – Intermediate
+Logic Building
+Your target: Combine multiple concepts and start creating interactive webpages.
+A. HTML – 8 questions
+41. Create a complete personal portfolio webpage containing About Me, Skills, Projects and Contact sections.
+
+42. Create a login form with email and password validation using HTML attributes.
+
+43. Create a feedback form using radio buttons, checkboxes, dropdowns and textarea.
+
+44. Create a webpage with a video, audio player and embedded YouTube video.
+
+45. Create a student admission form with different input types and appropriate labels.
+
+46. Create a product listing page with product images, descriptions, prices and links.
+
+47. Create a multi-section webpage with internal navigation links.
+
+48. Build a semantic blog article page with author information, publication date and related articles.
+B. CSS – 8 questions
+49. Create a responsive navbar that changes its layout on mobile screens.
+
+50. Design a responsive three-column card layout using CSS Grid.
+
+51. Create a login page with a centred login box using Flexbox.
+
+52. Create a profile card with an image, social links and hover animations.
+
+53. Build a responsive webpage using media queries for mobile, tablet and desktop.
+
+54. Create a dropdown menu using CSS.
+
+55. Create a loading spinner using CSS animations and @keyframes.
+
+56. Build a complete responsive landing page with navbar, hero section, cards and footer.
+C. JavaScript – 24 questions
+Functions and array methods
+57. Write a callback function that accepts another function as an argument.
+
+58. Use map() to convert an array of names into uppercase names.
+
+59. Use filter() to find all numbers greater than 50 from an array.
+
+60. Use reduce() to calculate the sum of all array elements.
+
+61. Use forEach() to print all elements of an array. Explain why it doesn't return a new array.
+
+62. Sort an array of numbers in ascending and descending order.
+
+63. Remove duplicate values from an array.
+
+64. Find the second-largest number in an array.
+Objects, classes and OOP
+65. Create an object with methods to calculate the area and perimeter of a rectangle.
+
+66. Create a class named Student with a constructor and a method to display student details.
+
+67. Create a Person class and extend it using a Student class. Use super().
+
+68. Demonstrate the use of static methods and static properties in a class.
+
+69. Use object destructuring to extract properties from an object.
+
+70. Use the spread operator to merge two arrays and two objects.
+DOM and events
+71. Create a button that changes the background colour of the webpage when clicked.
+
+72. Create a counter with Increment, Decrement and Reset buttons.
+
+73. Create a form that accepts a name and displays the entered name on the webpage without reloading.
+
+74. Create a program that adds new list items dynamically using JavaScript.
+
+75. Create a password visibility toggle using DOM manipulation.
+
+76. Create a digital clock that updates every second using setInterval().
+
+77. Create a character counter for a textarea.
+
+78. Create a simple To-Do List where users can add and delete tasks.
+
+79. Use event delegation to handle clicks on dynamically created list items.
+
+80. Create a dark mode and light mode toggle using JavaScript.
+
+Level 3 – Advanced
+Problem Solving & Projects
+Your target: Understand how JavaScript works behind the scenes and handle asynchronous operations.
+A. HTML + CSS combined – 8 challenges
+81. Build a complete responsive portfolio website with multiple sections.
+
+82. Create a responsive product card grid with at least six products.
+
+83. Create a responsive login and signup interface with separate forms.
+
+84. Build a responsive pricing table with three plans.
+
+85. Create a responsive dashboard layout with sidebar, navbar and main content.
+
+86. Build a responsive image gallery using CSS Grid.
+
+87. Create a multi-step registration form UI using HTML and CSS.
+
+88. Build a complete landing page for a fictional software company.
+B. JavaScript – 12 challenges
+Advanced functions and logic
+89. Write a function that accepts any number of arguments using the rest operator and calculates their sum.
+
+90. Create a closure that maintains a private counter and provides increment, decrement and get-value methods.
+
+91. Demonstrate lexical scope and explain the difference between local and global variables.
+
+92. Create a function that uses setTimeout() to print a message after three seconds.
+
+93. Create a program using setInterval() that prints numbers from 1 to 10, one second apart, and stops automatically.
+
+94. Write a program that demonstrates the difference between synchronous and asynchronous execution.
+Promises and asynchronous JavaScript
+95. Create a Promise that resolves after two seconds with the message "Data received".
+
+96. Create a Promise that rejects with an error message and handle it using .catch().
+
+97. Create a chain of three .then() methods and understand how returned values pass through the chain.
+
+98. Create two promises and execute them using Promise.all(). Handle rejection properly.
+
+99. Create two promises with different completion times and demonstrate Promise.race().
+
+100. Convert a Promise-based function into an async/await function. Handle errors using try...catch.
+C. Advanced practical projects – 20 challenges
+These combine multiple concepts. Don't just make them look good; make sure the functionality works.
+
+101. Calculator: Build a calculator that supports addition, subtraction, multiplication and division.
+
+102. Digital Clock: Display current time and date, updating automatically.
+
+103. To-Do App: Add, delete and mark tasks as completed.
+
+104. Quiz Application: Display questions, track answers and calculate the final score.
+
+105. Form Validation: Validate email, password, confirm password and required fields.
+
+106. Expense Tracker: Add income and expenses and calculate the remaining balance.
+
+107. Image Slider: Create next and previous buttons to navigate through images.
+
+108. Stopwatch: Implement start, pause and reset functionality.
+
+109. Weather App: Fetch weather data from a public weather API using fetch() and async/await.
+
+110. GitHub Profile Finder: Search for a GitHub username and display public profile information using the GitHub API.
+
+111. User Directory: Fetch users from an API and display their names, email addresses and other details.
+
+112. Random Quote Generator: Fetch or generate random quotes and display them.
+
+113. Currency Converter UI: Create an interface that converts between currencies using API data.
+
+114. Search Filter: Create a search bar that filters products dynamically as the user types.
+
+115. Countdown Timer: Create a timer that counts down to a specified date.
+
+116. Movie Search App: Fetch movie information from an API and display search results.
+
+117. Promise Simulator: Create three asynchronous tasks and compare their behaviour using Promise.all(), Promise.race() and Promise.allSettled().
+
+118. Product Dashboard: Fetch products from an API and display them with search and filtering functionality.
+
+119. Async Data Dashboard: Fetch data from multiple API endpoints and display it on a single webpage.
+
+120. Mini E-commerce Frontend: Create product cards, add-to-cart functionality, quantity updates and total price calculation.

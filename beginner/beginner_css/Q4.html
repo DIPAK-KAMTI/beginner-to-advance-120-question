@@ -1,0 +1,44 @@
+<!-- Create a button and apply a hover effect. -->
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>hover effect</title>
+    <style>
+        button{
+            background-color: lightblue;
+            color: darkblue;
+            font-size: 18px;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+        }
+        button:hover{
+            background-color: darkblue;
+            color: lightblue;
+        }
+    </style>
+ </head>
+ <body>
+    <div id="parent">
+        <button id="clickButton" type="button">Click me (hover over me)</button>
+    </div>
+    <p id="result">Click the button to see the event.</p>
+
+    <script>
+        const button = document.getElementById("clickButton");
+        const parent = document.getElementById("parent");
+        const result = document.getElementById("result");
+
+        button.addEventListener("click", function () {
+            result.textContent = "Button click handler ran.";
+            result.style.color = "green";
+        });
+
+        parent.addEventListener("click", function () {
+            result.textContent += " The click bubbled up to the parent.";
+        });
+    </script>
+ </body>
+ </html>
