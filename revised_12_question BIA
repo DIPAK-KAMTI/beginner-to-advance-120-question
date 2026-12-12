@@ -254,3 +254,39 @@ These combine multiple concepts. Don't just make them look good; make sure the f
 119. Async Data Dashboard: Fetch data from multiple API endpoints and display it on a single webpage.
 
 120. Mini E-commerce Frontend: Create product cards, add-to-cart functionality, quantity updates and total price calculation.
+
+
+
+Bilkul—yeh cheat sheet save kar lo. Aapka goal hai folder ko laptop ki working copy se hatana, par GitHub par rakhna. Iske liye sparse-checkout use karo; File Manager se folder delete mat karo.
+
+Pehle repository root par jao 
+cd /home/dipak/full_stack_develoment/12zero_challenge
+Confirm karo ki sahi jagah par ho:
+git rev-parse --show-toplevel
+Iska output repository ka path hona chahiye: /home/dipak/full_stack_develoment/12zero_challenge.
+
+Sirf intermediate laptop par rakhna; baaki folders hide karna
+git sparse-checkout set intermediate
+Yeh sirf intermediate ko rakhega aur doosre tracked folders, jaise beginner, ko local working copy se hatayega. beginner GitHub par rahega.
+
+Ek aur folder bhi laptop par rakhna ho
+Misal ke liye beginner ko bhi wapas laptop par lana ho:
+git sparse-checkout add beginner
+
+Saare folders wapas laptop par lana ho
+git sparse-checkout disable
+Isse beginner samet sab tracked folders wapas aa jayenge.
+
+Check karna
+git sparse-checkout list
+git status
+Pehli command batati hai ki local mein kaunse folders include hain. Sab theek ho toh git status mein working tree clean dikhna chahiye.
+
+Dhyan rahe: set purani selection ko replace karta hai; add ek folder aur include karta hai. Commands hamesha repository root se chalao—pichli baar nested folder se chalane par galat path select ho gaya tha. Sparse-checkout working files ko hatata hai; Git history ka data .git mein reh sakta hai.
+
+1:39 pm
+•
+Copilot Fusion (gpt-6-luna) • 0.1 credits
+
+
+
