@@ -1,0 +1,38 @@
+<!-- 71. Create a button that changes the background colour of the webpage when clicked.
+ -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Webpage-with-Button</title>
+    <style>
+        .btn{
+            height: auto;
+            width: 150px;
+            background-color: antiquewhite;
+            box-shadow: 1px 1px 10px 5px black;
+            border-radius: 12px ;
+            padding: 12px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <button class="btn">Click me</button>
+    <script>
+     const btn = document.querySelector(".btn");
+
+        function getRandomHexColor() {
+            const hex = Math.floor(Math.random() * 16777215).toString(16);
+            return `#${hex.padStart(6, "0")}`;
+        }
+
+        btn.addEventListener("click", () => {
+            const randomColor = getRandomHexColor();
+            document.body.style.backgroundColor = randomColor;
+            console.log(randomColor); // Shows the generated hex code in the console
+        });
+    </script>
+</body>
+</html>
